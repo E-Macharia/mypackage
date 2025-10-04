@@ -1,0 +1,26 @@
+Metadata-Version: 2.4
+Name: mypackage
+Version: 0.1
+Summary: An example package
+Home-page: https://github.com/E-Macharia/mypackage
+Author: Evans Macharia
+Author-email: machariaevans636@gmail.com
+License: MIT
+Description-Content-Type: text/markdown
+Requires-Dist: numpy
+Dynamic: author
+Dynamic: author-email
+Dynamic: description
+Dynamic: description-content-type
+Dynamic: home-page
+Dynamic: license
+Dynamic: requires-dist
+Dynamic: summary
+
+# mypackage
+
+This was created as an example of how to publish your own package
+
+# How to install
+
+fr
